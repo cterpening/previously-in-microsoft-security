@@ -1,0 +1,56 @@
+{
+  "title": "Who still depends on text or phone sign-in?",
+  "summary": "Entra’s December reminder gives tenant owners time to find users who rely on Microsoft-provided SMS and voice.",
+  "highlights": [
+    "Retirement Watch: rollout starts February 1, 2027",
+    "Find users who have no other registered sign-in method",
+    "Pilot another supported method and document recovery"
+  ],
+  "sources": [
+    [
+      "Microsoft Partner Center: December 7 Entra retirement reminder",
+      "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#prepare-for-sms-and-voice-retirement"
+    ],
+    [
+      "Microsoft Entra: retirement scope and behavior",
+      "https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement"
+    ],
+    [
+      "Microsoft Entra: authentication methods activity",
+      "https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-methods-activity"
+    ]
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Microsoft Security. For December 7: Microsoft repeated a date for the calendar. Its SMS and voice authentication delivery in Entra starts retiring on February 1, 2027. The tricky part is finding the people who have nothing else to fall back on. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "Retirement Watch · Read the dates",
+      "This is a reminder of a previously announced retirement, not a new deadline. Rollout begins February 1, 2027. Microsoft says it extends to global administrators and external users on July 1, 2027. That does not mean every tenant changes on the first day. Customer-managed telecom delivery configured through Microsoft Security Store is outside this retirement. Check the official guidance for your population rather than turning off a method based on a headline."
+    ],
+    [
+      "Entra · Find dependency before switching methods",
+      "Open your authentication methods activity report and start with people who have no other method registered. That’s a better starting point than the total number of people who have ever enrolled a phone. Pilot a passkey or another supported method with a small group, including someone who will need help if they lose a device.\n\nMake sure the help desk knows how to guide someone through recovery and registration. If you manage external users or emergency access accounts, check their treatment separately. The test is a successful sign-in and a recovery path, not just a registration count that went up."
+    ],
+    [
+      "Close",
+      "Start with the people who can’t sign in another way. Help them enroll, then test before the rollout reaches your tenant. That’s Previously in Microsoft Security."
+    ]
+  ],
+  "show": "Previously in Microsoft Security",
+  "period": "Coverage date 2026-12-07 · Published Dec. 10, 2026",
+  "say": {
+    "December 3": "December third",
+    "December 7": "December seventh",
+    "December 8": "December eighth",
+    "December 9": "December ninth",
+    "February 1, 2027": "February first, twenty twenty-seven",
+    "July 1, 2027": "July first, twenty twenty-seven",
+    "OpenCode": "Open Code",
+    "ClickFix": "Click Fix",
+    "SMS": "S-M-S",
+    "CISA": "Sissa",
+    "Entra": "Entra"
+  }
+}

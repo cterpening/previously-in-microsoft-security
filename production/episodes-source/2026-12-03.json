@@ -1,0 +1,60 @@
+{
+  "title": "What can Defender actually see?",
+  "summary": "Local AI agent protection is generally available for supported Windows agents, but expanded Defender data retention is still a preview.",
+  "highlights": [
+    "Defender: check runtime support for each approved local agent",
+    "Sentinel: verify preview eligibility and what the retention includes",
+    "Government Cloud Watch: Microsoft 365 government is not Azure Government"
+  ],
+  "sources": [
+    [
+      "Microsoft: December Security roundup",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/"
+    ],
+    [
+      "Microsoft Defender: AI agent support matrix",
+      "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix"
+    ],
+    [
+      "Microsoft Sentinel: feature availability by cloud",
+      "https://learn.microsoft.com/en-us/azure/sentinel/feature-availability"
+    ]
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Microsoft Security. For December 3: Defender’s protection for supported local AI agents on Windows is generally available. A separate preview expands security analytics. And a government note is about Intune, not a shortcut to claiming Azure Government coverage. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "Defender · Check the exact capability",
+      "Microsoft says its Windows runtime protection for supported local AI agents is generally available. It describes audit and block modes for supported activity. But a single checkmark doesn’t tell you a product can do everything. The support matrix breaks out capabilities, and coverage can differ across agents and modes.\n\nStart with the agents your organization actually approves. Check the current support matrix, operating system, licensing, and your policy settings. In a test group, verify an approved agent is visible in the right console and confirm which protective controls are enabled. Discovery is useful, but it isn’t the same as protection."
+    ],
+    [
+      "Sentinel · Confirm what retention covers",
+      "Microsoft is also previewing expanded security information and event management capabilities for eligible Defender customers. The announced 90 days of built-in retention apply to Defender data in that preview. Existing Sentinel customers can opt into the integrated experience. Don’t read that as 90 included days for every log you send to Sentinel. In a test workspace, pick one Defender data source and one other connector, and check how far back you can query each one under your current settings."
+    ],
+    [
+      "Government Cloud Watch · Name the environment",
+      "Microsoft’s same roundup says Intune’s Windows assessments against Center for Internet Security standards are in preview for commercial customers as well as Microsoft 365 Government Community Cloud High and the Department of Defense environment. That’s a statement about Intune in specific Microsoft 365 environments. It’s not an announcement that Defender runtime protection or the Sentinel preview shipped to Azure Government."
+    ],
+    [
+      "Close",
+      "This week’s question: for each control you plan to rely on, can you show what it sees, what it keeps, and what it can block? That’s Previously in Microsoft Security."
+    ]
+  ],
+  "show": "Previously in Microsoft Security",
+  "period": "Coverage date 2026-12-03 · Published Dec. 10, 2026",
+  "say": {
+    "December 3": "December third",
+    "December 7": "December seventh",
+    "December 8": "December eighth",
+    "December 9": "December ninth",
+    "February 1, 2027": "February first, twenty twenty-seven",
+    "July 1, 2027": "July first, twenty twenty-seven",
+    "OpenCode": "Open Code",
+    "ClickFix": "Click Fix",
+    "SMS": "S-M-S",
+    "CISA": "Sissa",
+    "Entra": "Entra"
+  }
+}

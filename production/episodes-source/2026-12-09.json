@@ -1,0 +1,56 @@
+{
+  "title": "How to prioritize a much bigger Patch Tuesday",
+  "summary": "Microsoft explained the jump in disclosures. Begin with affected assets and patch evidence, not the total count.",
+  "highlights": [
+    "Microsoft’s December 9 note explains the increase",
+    "Prioritize by confirmed applicability and exposure",
+    "Verify patch state after the rollout"
+  ],
+  "sources": [
+    [
+      "Microsoft Security Response Center: explaining December’s disclosure volume",
+      "https://www.microsoft.com/en-us/msrc/blog/2026/12/protecting-our-customers-as-we-respond-to-a-new-scale-of-vulnerability-discovery"
+    ],
+    [
+      "Microsoft Security Update Guide",
+      "https://msrc.microsoft.com/update-guide"
+    ],
+    [
+      "CISA: Known Exploited Vulnerabilities Catalog",
+      "https://www.cisa.gov/known-exploited-vulnerabilities-catalog"
+    ]
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Microsoft Security. For December 9: Microsoft explains why this month’s Patch Tuesday brought so many disclosures. A bigger list can make it harder to see what you should patch first. Here’s a way to turn the list into decisions. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "Patch Watch · What changed",
+      "Patch Tuesday was December 8. The next day, Microsoft’s Security Response Center said the month’s releases contained more disclosed vulnerabilities than Microsoft released across all of 2025. It attributed the jump to investment and security researcher collaboration, including AI-assisted discovery. The larger count is not a count of compromises, and it doesn’t tell you which of your systems are affected."
+    ],
+    [
+      "Patch Watch · Start with assets and exposure",
+      "First, match the affected products and versions in Microsoft’s Security Update Guide to your actual inventory. Include systems that missed their last check-in or aren’t covered by your main deployment tool. Prioritize confirmed affected assets where the service is exposed or especially important. Keep known exploitation separate from severity alone. Vendor notices and CISA’s catalog can help inform that distinction, but don’t infer that an item is harmless simply because it isn’t in the catalog.\n\nThen verify the fix after the rollout. Pick one high-priority device, check that it received the update Microsoft lists, and confirm the reported state after any required restart. Escalate exceptions with an owner, a plan, and a follow-up date. A green deployment dashboard is helpful. The evidence that the affected workload is actually on a fixed build is better."
+    ],
+    [
+      "Close",
+      "Nobody needs a podcast to read a long table aloud. The useful result is a shorter list of affected systems with owners and verified fixes. That’s Previously in Microsoft Security."
+    ]
+  ],
+  "show": "Previously in Microsoft Security",
+  "period": "Coverage date 2026-12-09 · Published Dec. 10, 2026",
+  "say": {
+    "December 3": "December third",
+    "December 7": "December seventh",
+    "December 8": "December eighth",
+    "December 9": "December ninth",
+    "February 1, 2027": "February first, twenty twenty-seven",
+    "July 1, 2027": "July first, twenty twenty-seven",
+    "OpenCode": "Open Code",
+    "ClickFix": "Click Fix",
+    "SMS": "S-M-S",
+    "CISA": "Sissa",
+    "Entra": "Entra"
+  }
+}

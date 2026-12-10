@@ -1,0 +1,56 @@
+{
+  "title": "An approved tool can still show up in an incident",
+  "summary": "Microsoft’s ClickFix report explains why OpenCode running on an endpoint is a lead to investigate, not a verdict.",
+  "highlights": [
+    "Threat Watch: Microsoft reported misuse of a legitimate coding agent",
+    "Triage the surrounding activity, not the process name alone",
+    "Use approved controls and follow your incident-response process"
+  ],
+  "sources": [
+    [
+      "Microsoft Threat Intelligence: ClickFix campaign and defensive guidance",
+      "https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/"
+    ],
+    [
+      "Microsoft Defender: AI agent support matrix",
+      "https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix"
+    ],
+    [
+      "Microsoft Defender: investigate incidents",
+      "https://learn.microsoft.com/en-us/defender-xdr/investigate-incidents"
+    ]
+  ],
+  "chapters": [
+    [
+      "Opening",
+      "Previously in Microsoft Security. For December 8: a legitimate coding agent appears in a Microsoft threat report. That doesn’t make every instance of the tool suspicious. The useful question is whether the surrounding activity matches normal developer work. This independent briefing uses AI-generated narration."
+    ],
+    [
+      "Threat Watch · What Microsoft reported",
+      "Microsoft Threat Intelligence described a ClickFix campaign targeting cryptocurrency users. A fake verification prompt tried to persuade users to take an unsafe action. In the activity Microsoft investigated, attackers combined a malicious browser extension with abuse of OpenCode, a legitimate coding agent. Microsoft did not say that installing OpenCode, or simply seeing the process running, proves a device is compromised.\n\nThe name of the tool is a lead, not a verdict. An approved tool running during a known development session is a different signal from the same tool appearing on an unmanaged path, at an unexpected time, with other suspicious events. Neither one observation nor the absence of one signal can decide the whole case."
+    ],
+    [
+      "Defender · Triage the timeline",
+      "If a Defender incident looks relevant, start with the incident timeline in your approved console. Check when the activity began, whose session it was in, whether the application and browser extensions were expected, and what else Defender observed around that time. Compare against approved installations and normal developer behavior. Preserve what you find and follow your own security team’s incident process if the evidence points to misuse.\n\nDon’t treat the presence of an agent as a reason to skip normal incident handling. Likewise, don’t assume that having an authorized agent makes nearby suspicious behavior harmless. Use the incident evidence together and check the current support matrix before assuming a particular policy covers a particular agent."
+    ],
+    [
+      "Close",
+      "If you see the tool name on an alert, ask what happened before and after it ran. That’s a better first question than whether the tool is good or bad. That’s Previously in Microsoft Security."
+    ]
+  ],
+  "show": "Previously in Microsoft Security",
+  "period": "Coverage date 2026-12-08 · Published Dec. 10, 2026",
+  "say": {
+    "December 3": "December third",
+    "December 7": "December seventh",
+    "December 8": "December eighth",
+    "December 9": "December ninth",
+    "February 1, 2027": "February first, twenty twenty-seven",
+    "July 1, 2027": "July first, twenty twenty-seven",
+    "OpenCode": "Open Code",
+    "ClickFix": "Click Fix",
+    "SMS": "S-M-S",
+    "CISA": "Sissa",
+    "Entra": "Entra"
+  }
+}
