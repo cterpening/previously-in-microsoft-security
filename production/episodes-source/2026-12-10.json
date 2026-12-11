@@ -1,0 +1,51 @@
+{
+  "title": "Exchange and Windows get December 10 security updates",
+  "show": "Previously in Microsoft Security",
+  "period": "December 10, 2026 Eastern",
+  "chapters": [
+    [
+      "Headlines",
+      "Previously in Microsoft Security, for December 10. Microsoft released an Exchange Server security update and out-of-band Windows updates. Here’s who should check and how to verify what got installed. This briefing uses AI-generated narration."
+    ],
+    [
+      "Who should check",
+      "Microsoft’s December 10 advisory identifies this package as KB5133456. It lists fixes for multiple Exchange Server vulnerabilities. The package is for Exchange Server Subscription Edition Cumulative Update 1. If you run Exchange on premises, including in a hybrid setup, inventory the servers you manage and match their edition and installed build to the official update notes. Do not infer the same action applies to Exchange Online."
+    ],
+    [
+      "Verify the change",
+      "Use your regular change process to stage the applicable update. After installation, Microsoft recommends running Exchange Server Health Checker to verify success and identify any follow-up actions. Separately, confirm the expected mail flow and any hybrid functions you depend on. Record the updated build and a verification result for each server. A successful installer on one server is not a receipt for the rest of the fleet."
+    ],
+    [
+      "Windows out-of-band updates",
+      "Microsoft also released out-of-band updates for Windows 11 and Windows Server 2025. The update numbers differ by Windows version. Check the exact edition and build against Microsoft’s support notes before staging a package, and check the installed build after the reboot. Keep that verification separate from the Exchange update."
+    ]
+  ],
+  "sources": [
+    [
+      "Microsoft Support: Exchange Server SE CU1 security update KB5133456",
+      "https://support.microsoft.com/en-us/servicing/exchange/server/update/2026/5133456"
+    ],
+    [
+      "Microsoft: Exchange Server Health Checker",
+      "https://microsoft.github.io/CSS-Exchange/Diagnostics/HealthChecker/"
+    ],
+    [
+      "Microsoft Support: Windows 11 out-of-band update KB5143579",
+      "https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update"
+    ],
+    [
+      "Microsoft Support: Windows Server 2025 out-of-band update KB5143580",
+      "https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update"
+    ]
+  ],
+  "say": {
+    "KB5133456": "K B five one three three four five six"
+  },
+  "published": "2026-12-11",
+  "summary": "Exchange and Windows get December 10 security updates.",
+  "highlights": [
+    "Who should check",
+    "Verify the change",
+    "Windows out-of-band updates"
+  ]
+}
