@@ -17,8 +17,8 @@
     <itunes:type>episodic</itunes:type>
     <item>
       <title>Purview puts Cowork file checks on the roadmap</title>
-      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-11/</link>
-      <description>December 11, 2026 coverage: Purview puts Cowork file checks on the roadmap. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-11/</description>
+      <link>https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-11/</link>
+      <description>&lt;p&gt;December 11, 2026 coverage: Purview puts Cowork file checks on the roadmap. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580459&quot;&gt;Microsoft 365 Roadmap: Purview and Cowork, item 580459&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.microsoft.com/releasecommunications/api/v2/m365&quot;&gt;Microsoft: public roadmap data&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-11/</guid>
       <pubDate>Sat, 12 Dec 2026 08:07:46 +0000</pubDate>
       <itunes:duration>00:01:27</itunes:duration>
@@ -27,8 +27,8 @@
     </item>
     <item>
       <title>Exchange and Windows get December 10 security updates</title>
-      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-10/</link>
-      <description>December 10, 2026 coverage: Exchange and Windows get December 10 security updates. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-10/</description>
+      <link>https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-10/</link>
+      <description>&lt;p&gt;December 10, 2026 coverage: Exchange and Windows get December 10 security updates. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-10/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://support.microsoft.com/en-us/servicing/exchange/server/update/2026/5133456&quot;&gt;Microsoft Support: Exchange Server SE CU1 security update KB5133456&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://microsoft.github.io/CSS-Exchange/Diagnostics/HealthChecker/&quot;&gt;Microsoft: Exchange Server Health Checker&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/12/kb5143579-windows-11-24h2-25h2-26h2-security-update&quot;&gt;Microsoft Support: Windows 11 out-of-band update KB5143579&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://support.microsoft.com/en-us/servicing/os/windows-server/2026/12/kb5143580-windows-server-2025-security-update&quot;&gt;Microsoft Support: Windows Server 2025 out-of-band update KB5143580&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-10/</guid>
       <pubDate>Fri, 11 Dec 2026 08:09:36 +0000</pubDate>
       <itunes:duration>00:01:46</itunes:duration>
@@ -37,8 +37,8 @@
     </item>
     <item>
       <title>How to prioritize a much bigger Patch Tuesday</title>
-      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-09/</link>
-      <description>December 9, 2026 coverage: Microsoft explained the jump in disclosures. Begin with affected assets and patch evidence, not the total count. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-09/</description>
+      <link>https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-09/</link>
+      <description>&lt;p&gt;December 9, 2026 coverage: Microsoft explained the jump in disclosures. Begin with affected assets and patch evidence, not the total count. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-09/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.microsoft.com/en-us/msrc/blog/2026/12/protecting-our-customers-as-we-respond-to-a-new-scale-of-vulnerability-discovery&quot;&gt;Microsoft Security Response Center: explaining December’s disclosure volume&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://msrc.microsoft.com/update-guide&quot;&gt;Microsoft Security Update Guide&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.cisa.gov/known-exploited-vulnerabilities-catalog&quot;&gt;CISA: Known Exploited Vulnerabilities Catalog&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-09/</guid>
       <pubDate>Thu, 10 Dec 2026 13:20:56 +0000</pubDate>
       <itunes:duration>00:02:05</itunes:duration>
@@ -47,8 +47,8 @@
     </item>
     <item>
       <title>An approved tool can still show up in an incident</title>
-      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-08/</link>
-      <description>December 8, 2026 coverage: Microsoft’s ClickFix report explains why OpenCode running on an endpoint is a lead to investigate, not a verdict. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-08/</description>
+      <link>https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-08/</link>
+      <description>&lt;p&gt;December 8, 2026 coverage: Microsoft’s ClickFix report explains why OpenCode running on an endpoint is a lead to investigate, not a verdict. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-08/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.microsoft.com/en-us/security/blog/2026/12/08/clickfix-campaign-targets-crypto-users-with-ai-coding-agent/&quot;&gt;Microsoft Threat Intelligence: ClickFix campaign and defensive guidance&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix&quot;&gt;Microsoft Defender: AI agent support matrix&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/defender-xdr/investigate-incidents&quot;&gt;Microsoft Defender: investigate incidents&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-08/</guid>
       <pubDate>Thu, 10 Dec 2026 13:20:56 +0000</pubDate>
       <itunes:duration>00:02:17</itunes:duration>
@@ -57,8 +57,8 @@
     </item>
     <item>
       <title>Who still depends on text or phone sign-in?</title>
-      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-07/</link>
-      <description>December 7, 2026 coverage: Entra’s December reminder gives tenant owners time to find users who rely on Microsoft-provided SMS and voice. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-07/</description>
+      <link>https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-07/</link>
+      <description>&lt;p&gt;December 7, 2026 coverage: Entra’s December reminder gives tenant owners time to find users who rely on Microsoft-provided SMS and voice. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-07/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#prepare-for-sms-and-voice-retirement&quot;&gt;Microsoft Partner Center: December 7 Entra retirement reminder&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/entra/identity/authentication/concept-sms-voice-retirement&quot;&gt;Microsoft Entra: retirement scope and behavior&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/entra/identity/authentication/howto-authentication-methods-activity&quot;&gt;Microsoft Entra: authentication methods activity&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-07/</guid>
       <pubDate>Thu, 10 Dec 2026 13:20:56 +0000</pubDate>
       <itunes:duration>00:01:51</itunes:duration>
@@ -67,8 +67,8 @@
     </item>
     <item>
       <title>What can Defender actually see?</title>
-      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-03/</link>
-      <description>December 3, 2026 coverage: Local AI agent protection is generally available for supported Windows agents, but expanded Defender data retention is still a preview. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-03/</description>
+      <link>https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-03/</link>
+      <description>&lt;p&gt;December 3, 2026 coverage: Local AI agent protection is generally available for supported Windows agents, but expanded Defender data retention is still a preview. Narration is AI-generated.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-03/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.microsoft.com/en-us/security/blog/2026/12/03/whats-new-in-microsoft-security-december-2026/&quot;&gt;Microsoft: December Security roundup&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/defender-endpoint/ai-agent-support-matrix&quot;&gt;Microsoft Defender: AI agent support matrix&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://learn.microsoft.com/en-us/azure/sentinel/feature-availability&quot;&gt;Microsoft Sentinel: feature availability by cloud&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
       <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-03/</guid>
       <pubDate>Thu, 10 Dec 2026 13:20:56 +0000</pubDate>
       <itunes:duration>00:02:26</itunes:duration>
