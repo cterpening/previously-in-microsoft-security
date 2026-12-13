@@ -1,0 +1,79 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<rss xmlns:atom="http://www.w3.org/2005/Atom" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" version="2.0">
+  <channel>
+    <title>Previously in Microsoft Security</title>
+    <link>https://cterpening.github.io/previously-in-microsoft-security/</link>
+    <atom:link href="https://cterpening.github.io/previously-in-microsoft-security/feed.xml" rel="self" type="application/rss+xml" />
+    <description>An independent short briefing. Changes across Microsoft Defender, Sentinel, Entra, and Purview, with practical next steps. Narration is AI-generated.</description>
+    <language>en-us</language>
+    <itunes:author>Previously in Microsoft Security</itunes:author>
+    <itunes:owner>
+      <itunes:name>Previously in Microsoft Security</itunes:name>
+      <itunes:email>PreviouslyInPodcasts@hotmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://cterpening.github.io/previously-in-microsoft-security/artwork/show-cover.jpg" />
+    <itunes:category text="Technology" />
+    <itunes:explicit>false</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <item>
+      <title>Purview puts Cowork file checks on the roadmap</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-11/</link>
+      <description>December 11, 2026 coverage: Purview puts Cowork file checks on the roadmap. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-11/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-11/</guid>
+      <pubDate>Sat, 12 Dec 2026 08:07:46 +0000</pubDate>
+      <itunes:duration>00:01:27</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-security/previously-in-microsoft-security-2026-12-11.mp3" length="1045894" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Exchange and Windows get December 10 security updates</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-10/</link>
+      <description>December 10, 2026 coverage: Exchange and Windows get December 10 security updates. AI-generated narration. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-10/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-10/</guid>
+      <pubDate>Fri, 11 Dec 2026 08:09:36 +0000</pubDate>
+      <itunes:duration>00:01:46</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-security/previously-in-microsoft-security-2026-12-10.mp3?v=98e427122daf" length="1270328" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>How to prioritize a much bigger Patch Tuesday</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-09/</link>
+      <description>December 9, 2026 coverage: Microsoft explained the jump in disclosures. Begin with affected assets and patch evidence, not the total count. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-09/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-09/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:20:56 +0000</pubDate>
+      <itunes:duration>00:02:05</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-security/previously-in-microsoft-security-2026-12-09.mp3" length="1495428" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>An approved tool can still show up in an incident</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-08/</link>
+      <description>December 8, 2026 coverage: Microsoft’s ClickFix report explains why OpenCode running on an endpoint is a lead to investigate, not a verdict. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-08/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-08/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:20:56 +0000</pubDate>
+      <itunes:duration>00:02:17</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-security/previously-in-microsoft-security-2026-12-08.mp3" length="1644955" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>Who still depends on text or phone sign-in?</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-07/</link>
+      <description>December 7, 2026 coverage: Entra’s December reminder gives tenant owners time to find users who rely on Microsoft-provided SMS and voice. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-07/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-07/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:20:56 +0000</pubDate>
+      <itunes:duration>00:01:51</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-security/previously-in-microsoft-security-2026-12-07.mp3" length="1334000" type="audio/mpeg" />
+    </item>
+    <item>
+      <title>What can Defender actually see?</title>
+      <link>https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-03/</link>
+      <description>December 3, 2026 coverage: Local AI agent protection is generally available for supported Windows agents, but expanded Defender data retention is still a preview. Narration is AI-generated. Transcript and sources: https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-03/</description>
+      <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-03/</guid>
+      <pubDate>Thu, 10 Dec 2026 13:20:56 +0000</pubDate>
+      <itunes:duration>00:02:26</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+      <enclosure url="https://cterpening.github.io/previously-in-microsoft-security/previously-in-microsoft-security-2026-12-03.mp3" length="1751304" type="audio/mpeg" />
+    </item>
+  </channel>
+</rss>
