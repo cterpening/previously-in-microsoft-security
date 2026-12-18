@@ -16,6 +16,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <item>
+  <title>What Defender can contain before an analyst gets there</title>
+  <link>https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-17/</link>
+  <description>&lt;p&gt;Microsoft’s December 17 field report illustrates where automated containment helps and what security teams should verify before relying on it.&lt;/p&gt;&lt;p&gt;Episode notes and transcript - &lt;a href="https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-17/"&gt;https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-17/&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Defender: December 17 field report and defensive guidance - &lt;a href="https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399"&gt;https://techcommunity.microsoft.com/blog/microsoftthreatprotectionblog/protect-against-agentic-offensive-frameworks-with-microsoft-defender-and-microso/4583399&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Microsoft Learn: Defender XDR attack disruption prerequisites and Action center - &lt;a href="https://learn.microsoft.com/en-us/defender-xdr/configure-attack-disruption"&gt;https://learn.microsoft.com/en-us/defender-xdr/configure-attack-disruption&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Narration is AI-generated.&lt;/p&gt;</description>
+  <guid isPermaLink="true">https://cterpening.github.io/previously-in-microsoft-security/episodes/2026-12-17/</guid>
+  <pubDate>Fri, 18 Dec 2026 09:43:34 +0000</pubDate>
+  <itunes:duration>00:01:40</itunes:duration>
+  <itunes:explicit>false</itunes:explicit>
+  <enclosure url="https://cterpening.github.io/previously-in-microsoft-security/previously-in-microsoft-security-2026-12-17.mp3" length="1197592" type="audio/mpeg" />
+</item>
+    <item>
       <title>Purview puts Cowork file checks on the roadmap</title>
       <link>https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-11/</link>
       <description>&lt;p&gt;December 11, 2026 coverage: Purview puts Cowork file checks on the roadmap. AI-generated narration.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://microsoft-security.previouslyinpodcasts.com/episodes/2026-12-11/&quot;&gt;Episode notes and transcript&lt;/a&gt;&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;&lt;a href=&quot;https://www.microsoft.com/en-us/microsoft-365/roadmap?id=580459&quot;&gt;Microsoft 365 Roadmap: Purview and Cowork, item 580459&lt;/a&gt;&lt;/li&gt;&lt;li&gt;&lt;a href=&quot;https://www.microsoft.com/releasecommunications/api/v2/m365&quot;&gt;Microsoft: public roadmap data&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</description>
